@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ptBR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/stylePagamento.css">
+    <link rel="stylesheet" href="./css/styleRodape.css">
+    <link rel="shortcut icon" href="./img/janelaIcone.png" type="image/x-icon">
+    <title>Super Janela Brothers</title>
+</head>
+
+<body>
+
+    <div class="center">
+        <div class="box">
+            <div class="icon"><a href="./home.html"><img id="hover" src="./img/jane.png" alt=""></a></div>
+            <div class="text">
+                <p class="text">Insira as informações do seu Cartão</p>
+            </div>
+            <div class="center">
+                <div class="form">
+                    <form action="./obrigado.html">
+                        <input required="required" id="hover" type="text" name="Número do Cartão"
+                            placeholder="Número do Cartão" maxlength="16">
+                        <input required="required" id="hover" type="text" name="Nome Completo do Titular"
+                            placeholder="Nome Completo do Titular">
+                        <input required="required" id="hover" type="text" name="CPF do Titular"
+                            placeholder="CPF do Titular" maxlength="11">
+                        <div class="center">
+                            <input required="required" id="hover" name="Data de Vencimento"
+                                placeholder="Data de Vencimento"   type="text" 
+                                placeholder="MM/YYYY" 
+                                onfocus="this.type='month'" 
+                                onblur="if (!this.value) this.type='text'">
+                            <input required="required" id="hover" type="text" name="Código de Segurança"
+                                placeholder="CVV" maxlength="3">
+                        </div>
+                        <input type="submit" id="hover" value="Comprar">
+                    </form>
+                    <p>Ao clicar em comprar, o pagamento sera efetuado e você voltará para a página inicial.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="rodapeCenter">
+        <div class="rodape">
+            <div class="rodapeE">
+                <div class="rodapeLogo">
+                    <a href="./home.html"><img class="logo" src="./img/jane.png"></a>
+                </div>
+                <div class="atendimento">
+                    <h2>Horários de atendimento:</h2>
+                    <p>Segunda, Terça e Quinta das 13h30 às 18h50</p>
+                    <p>Quarta e Sexta das 7h30 às 17h00</p>
+                </div>
+            </div>
+            <div class="rodapeD">
+                <div class="contato">
+                    <h2>Contato: </h2>
+                    <p>Telefone: +55 (11) 99300-1135</p>
+                    <p>Instagram: @superjanelabrothers</p>
+                    <p>E-mail: super.janela@brothers.com</p>
+                </div>
+                <div class="criadores">
+                    <h2>Criadores:</h2>
+                    <p>Arthur Yozhiyoka de Carvalho</p>
+                    <p>Bernardo de Souza Madureira</p>
+                    <p>Wesley Daniel Correia</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="rodapeLinha"></div>
+    <div class="rodapeAviso">
+        <p>Super Janela Brothers é um exercício acadêmico e não distribui janelas</p>
+    </div>
+</body>
+
+</html>

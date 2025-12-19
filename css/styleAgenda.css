@@ -1,0 +1,227 @@
+@font-face {
+    font-family: myFont;
+    src: url(./coolvetica\ condensed\ rg.otf) ;
+}
+*{
+    font-family: myFont;
+    font-size:18px;
+    margin: 0;
+    padding: 0;
+}
+@font-face {
+    font-family: myFont;
+    src: url(./coolvetica\ condensed\ rg.otf) ;
+}
+*{
+    font-family: myFont;
+    font-size:18px;
+    margin: 0;
+    padding: 0;
+}
+.header{
+    height: auto;
+    width: 100%;
+    display: flex;
+    background-color: #A80000;
+    justify-content: center;
+}
+.searchbar form{
+    width: 800px;
+}
+img{
+    height: 150px;
+    width: auto;
+}
+.searchbar{
+    height: 50px;
+    width: 800px;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 60px;
+    display: flex;
+    margin-top: 25px;
+}
+.searchbar input{
+    background: transparent;
+    flex: 1;
+    border: 0;
+    outline: none;
+    padding: 24px 20px;
+    font-size: 20px;
+}
+.searchbar form button{
+    border: 0;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    background-color: #ba3333; 
+    cursor: pointer;
+    margin-left: 540px;
+    margin-top: 10px;
+}
+.searchbar form button img{
+    width: 25px;
+    height: auto;
+}
+.box{
+    display: flex;
+    justify-content: center;
+}
+.box a p{
+    margin-left: 60px;
+    margin-top: 5px;
+    color: #FFBD59;
+}
+.box a{
+    text-decoration: none;
+}
+.box img{
+    height: 50px;
+    width: auto;
+    margin-left: 50px;
+    margin-top: 25px;
+}
+.box2 img{
+    height: 50px;
+    width: auto;
+    margin-top: 25px;
+    margin-left: 65px;
+}
+.box2{
+    padding-right: 5px;
+}
+.box2 a p{
+    margin-top: 5px;
+    margin-left: 70px;
+    color: #FFBD59;
+}
+.box2 a{
+    text-decoration: none;
+}
+.janelas{
+    padding-top: 25px;
+    text-align: center;
+    font-size: x-large;
+    font-weight: bold;
+    height: 1000px;
+}
+.navbar{
+    height:50px;
+    width: auto;
+    background-color: #FFBD59;
+    display: flex;
+    padding: 5px 5px;
+    justify-content: center;
+}
+.categorias{
+    width: 200px;
+    height: 40px;
+    text-align: center;
+    text-decoration: none;
+    margin: 10px;
+}
+.categorias a{
+    text-decoration: none;
+}
+.categorias p{
+    color: black;
+    transition: 0.5s;
+}
+#hover :hover{
+    scale: 1.2;
+    color: #ff4242;
+}
+.footer{
+    height: 250px;
+    width: auto;
+    background-color: #A80000;
+    display: flex;
+    justify-content: center;
+}
+.logo{
+    height:100px;
+    width: auto;
+}
+.footerBox{
+    padding-top: 50px;
+    padding-left: 920px;
+    font-size: 12px;
+    text-align: right;
+    color: #FFBD59;
+}
+.footer2{
+    display: flex;
+    height: 250px;
+    width: auto;
+    background-color: #A80000;
+    justify-content: center;
+
+}
+.footerBox2{
+    color: #FFBD59;
+    padding: 10px;
+    margin-right: 1100px;
+}
+.footerStripe{
+    height: 5px;
+    background: #FFBD59;
+    width: auto;
+}
+.footerFinal{
+    justify-content: center;
+    display: flex;
+    height: 50px;
+    background-color: #A80000;
+    width: auto;
+    color: #FFBD59;
+    letter-spacing: 1px;
+    padding-left: 10px;
+}
+.footer div ol p{
+    padding-top: 25px;
+    padding-right: 5px;
+}
+input::-webkit-search-cancel-button{
+    -webkit-appearance: none;
+}
+.cat{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.lettering{
+    width: 500px;
+    background-color: #A80000;
+    margin-top: 50px;
+    border-radius: 15px;
+    display: grid;
+    justify-content: center;
+    text-align: center;
+    height: auto;
+    padding: 20px;
+}
+.lettering div img{
+    width: 500px;
+    height: auto;
+    border-radius: 15px;
+}
+.lettering div p{
+    color: #FFBD59;
+    letter-spacing: 1px;
+    font-size: 36px;
+}
+.lettering div input{
+    margin-top: 40px;
+    background-color: #ffeac9;
+    border: 0;
+    border-radius: 5px;
+    font-size: 36px;
+    color: dimgray;
+    height: 75px;
+    width: 250px;
+    margin-left: 5px;
+    padding: 5px;
+}
+.placeholder{
+    height: 100px;
+}

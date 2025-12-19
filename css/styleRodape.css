@@ -1,0 +1,72 @@
+.rodapeCenter{
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    background-color: #A80000;
+}
+.rodape{
+    height: auto;
+    width: 1280px;
+    background-color: #A80000;
+    display: flex;
+    justify-content: center;
+}
+.rodape p{
+    padding: 10px;
+    color: #FFBD59;
+    font-size: 18px;
+}
+.rodape h2{
+    color: #FFBD59;
+    font-size: 24px;
+    padding: 10px;
+}
+.rodapeE{
+    width: 50%;
+    color: #FFBD59;
+    font-size: 12px;
+    text-align: left;
+
+}
+.rodapeLogo {
+    align-self: flex-start;
+    height: auto;
+    width: auto;
+}
+.rodapeLogo img{
+    width: 50%;
+    height: auto;
+}
+.atendimento{
+    padding: 120px 20px 20px 20px;
+}
+.rodapeD{
+    width: 50%;
+    color: #FFBD59;
+    font-size: 12px;
+    text-align: right;
+}
+.contato{
+    padding: 20px;
+}
+.criadores{
+    padding: 20px;
+}
+.rodapeLinha {
+    height: 5px;
+    background: #FFBD59;
+    width: auto;
+}
+.rodapeAviso{
+    display: flex;
+    justify-content: center;
+    width: auto;
+    height: auto;
+    background-color: #A80000;
+    padding: 15px; 
+
+}
+.rodapeAviso p{
+    color: #FFBD59;
+}
